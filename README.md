@@ -15,7 +15,7 @@ HTML5, CSS3, JavaScript (ES6+). No libraries, build step or CDN.
 ## Screenshots
 | Login | Signup on mobile |
 |---|---|
-| ![Login](assets/login.png) | ![Signup](assets/signup-mobile.png) |
+| ![Login](login.png) | ![Signup](signup-mobile.png) |
 
 ## Structure
     login-signup-form/
