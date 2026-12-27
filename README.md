@@ -71,5 +71,6 @@ This is a demonstration, not an authentication system. No accounts are created, 
 Server-side authentication, a real Terms page, breached-password checks, a light theme.
 
 ## License
-MIT License. Add a `LICENSE` file with your name and the year before publishing.
+This project is licensed under the [MIT License](LICENSE).
+Copyright © 2026 Your Name
 
