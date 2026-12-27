@@ -72,5 +72,5 @@ Server-side authentication, a real Terms page, breached-password checks, a light
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
-Copyright © 2026 Your Name
+Copyright © 2026 Vasanthakumar S
 
